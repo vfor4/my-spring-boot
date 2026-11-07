@@ -1,0 +1,1 @@
+org.springframework.context.ApplicationListener=io.github.vfor4.myspringboot.application.events.MyAppEventsListener,io.github.vfor4.myspringboot.application.events.MyAppWebServiceReadyListener

@@ -1,0 +1,18 @@
+spring:
+  main:
+    lazy-initialization: true
+  application:
+    name: my-spring-boot
+    admin:
+      enabled: true
+  jmx:
+    enabled: true
+    #    org: Debug
+
+my-service:
+  name: my
+  port: 8000
+my-random:
+  randInteger: ${random.int}
+  randLong: ${random.long}
+  randUUID: ${random.uuid}
