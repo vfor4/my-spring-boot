@@ -1,0 +1,181 @@
+Signature-Version: 1.0
+Created-By: 17.0.16 (Oracle Corporation)
+SHA-256-Digest-Manifest: o1hLZW576Asla1668PBZs7GDYHIvEaFFgfDKdsMrNe8=
+SHA-256-Digest-Manifest-Main-Attributes: JN2fWV57NCvbTZbYtAnQlA4HJJzE43Y
+ uGc5qjKCmYDg=
+
+Name: content/root_l.xhtml
+SHA-256-Digest: jVybM8VJpsot/K4i3AeZGhM7A0EO5MMWK7rGrWEfXZ8=
+
+Name: content/console_samples_l.xhtml
+SHA-256-Digest: YFLBh8+i44jVhy+32KwOn/WECp2FutJlXtqj3xYA2w8=
+
+Name: plugin.xml
+SHA-256-Digest: Q2zPQ0PEB9r9MrGemf9gYleIw61qwQ/XKLzxQ8dAsJM=
+
+Name: content/images/memleak.png
+SHA-256-Digest: SDqwWHF1TrzIRmz9Ct1gXk43kUyguXTB9Y2euNU9IAQ=
+
+Name: content/images/output_general.gif
+SHA-256-Digest: GgG0ATXmCDvgO5gAOa03ykfW1jpK2SjRPtEBTGeocag=
+
+Name: content/images/mission_control_64.png
+SHA-256-Digest: u/JTslbK0JCffSJS3KyIuz7LEpOa9w91DLndMMFN7s4=
+
+Name: content/images/dtrace.gif
+SHA-256-Digest: bzJhtuDvbSpCZ/QB69jZVibzqbj7oPiSKdNozFrMQ/k=
+
+Name: plugin.properties
+SHA-256-Digest: zR5ht7dPDMcgvxn+Km2KqP4GgLy270gdr8xnzGscmTQ=
+
+Name: content/jfr_samples_l.xhtml
+SHA-256-Digest: rt8HvzN2vTkIIA4xjZJuIVTF5dBURPw9tfOb545NqNg=
+
+Name: content/standby.xhtml
+SHA-256-Digest: wxOCkzgWoamBRBBnsyGm8L3oeFIijK3HJaZIxlnYgQ8=
+
+Name: license/LICENSE.txt
+SHA-256-Digest: Fs2VY7Z4U2UA1KpYGd1b2AAqFHkc0ZBqW/z7Oz5BfAc=
+
+Name: content/images/icon_tutorial.gif
+SHA-256-Digest: Ql13YZjbeDJfzi3Dl0wQMPtl/AImdHdrkkH8fazzOiA=
+
+Name: content/standby.css
+SHA-256-Digest: nGIQVe6kF57A5xfOnK+gyMsBrjtrk333lA5XaXJgu4o=
+
+Name: content/images/expandallnodes.gif
+SHA-256-Digest: iOkeChpFBFx7i/PtK3683Mr/o44PisIl5lMUyCQLgrA=
+
+Name: content/plugins_samples.xhtml
+SHA-256-Digest: yWddHghR/07e3y3KHB+8xFQYoPO2LnrGamCbIfvE6uI=
+
+Name: content/strings.xhtml
+SHA-256-Digest: XukvlSEAuYsyHtsgDa7eKAUmiTayA0XPHg7zKpTS3Dc=
+
+Name: content/images/missioncontrol.gif
+SHA-256-Digest: UsX3CqEdCe6Su9wZULkTvddIMbpaRTFyEpFxjGY5sfo=
+
+Name: content/images/toolbar-runtime-64.png
+SHA-256-Digest: /Bv8/Ztcp7SgHzT9FosaxpIVeNUBTaY5mw3wIK2Fmr4=
+
+Name: content/images/toolbar-threads-64.png
+SHA-256-Digest: i9/ppRJyF8NcbgHYb+gLnzrjEGPqm9UJyaT8rQdgA6c=
+
+Name: content/images/jfr.png
+SHA-256-Digest: zhKDEvsbEE+YNcsyVKQ8LL1Nu7WcV+JvIhfiFTRh948=
+
+Name: content/images/help.gif
+SHA-256-Digest: lYCOs5NIWfpiVJgizNIgRx/4XQBIFcQBBGH9ZqrqT9s=
+
+Name: content/jfr_samples.xhtml
+SHA-256-Digest: 7wgDwO/zm4yS1UKOvKYeEnmkmbjJ3Adbcl7+ONPaTa8=
+
+Name: content/root.css
+SHA-256-Digest: FQLFZYvG9PofVbNfweXTQm/nqhvid1S6AXRc1W5EOyA=
+
+Name: META-INF/maven/org.openjdk.jmc/org.openjdk.jmc.rcp.intro/pom.prope
+ rties
+SHA-256-Digest: 9KfbdxDgIcPbvJilRDYEy8PONNU5+v+h7RkwwVZ7DTM=
+
+Name: org/openjdk/jmc/rcp/intro/FlightRecordingExampleAction.class
+SHA-256-Digest: EnmUTbSPcTfxnMHl2scox9y6l2Us6+Dpnh7DNjDSzVU=
+
+Name: content/images/debug_watch.gif
+SHA-256-Digest: jnBumWJnBj+nIc5x53Gzwt0K1YDUOoRpHMdLtSz/ZLI=
+
+Name: introContent.xml
+SHA-256-Digest: GzJsXo0fVATlFweEOxQWHh5zZcWYB31ihX7fdCBHvVk=
+
+Name: content/images/instancesgraph.gif
+SHA-256-Digest: e3Yg5f0orefAorthGG2d7H+bpK6aCLh0jzIdib8V21o=
+
+Name: content/images/gc-16.png
+SHA-256-Digest: v8PEZPQ+za3Bb8FQ+MMj4aIL/hVsOU2AiOfc4PhrVm4=
+
+Name: content/pageparts.xhtml
+SHA-256-Digest: sfY49KWy0QYYl1BZdKY829sxo7Qn9+sU6FvY28ZfxDE=
+
+Name: content/images/toolbar-latency-64.png
+SHA-256-Digest: 4GegqOPycoWpIM3wFu79wXGq0zW4mL9/a86GUBvJRoY=
+
+Name: content/images/toolbar-memory-64.png
+SHA-256-Digest: r1GD2XCPqaUhXeYrpN+ed9mWXmXyOOXM6ZvZLpwVz0w=
+
+Name: content/images/joined_classes_16.png
+SHA-256-Digest: Jkp5Rxu5/AOpFjzc0g1xkygIKHUxRrUJB+5rUomclYk=
+
+Name: content/images/joverflow_16.png
+SHA-256-Digest: E4RxuJwZLT0kbL6ftffPp8rd/oiqzPtpw7mM89HqX1U=
+
+Name: content/console_samples.xhtml
+SHA-256-Digest: 7LKgKwylV2/5EA4Rr8v0vxsgIw8g75T6ifu5sEQ5sKM=
+
+Name: content/root_l.css
+SHA-256-Digest: gDXGw5qrFb7UFZcGbMYG+bruqm2N5RdbIW+KmA9bP7k=
+
+Name: content/images/toolbar-mbean-64.png
+SHA-256-Digest: SNjZ1DifOA9tqL9egqArmDwsdF2IW6DREkP+jgfaSqk=
+
+Name: content/shared.css
+SHA-256-Digest: lHj+oMruz4n2t0nnAYhAT2Q9JLCL5RADOFNpXfHFGOI=
+
+Name: content/images/debug_callstack.gif
+SHA-256-Digest: Uc3uwu9dUaMUs1rWd4/bfs4s3AnbsFaIuLHiKwyJlgg=
+
+Name: content/images/typesgraph_C.gif
+SHA-256-Digest: JxC/MeqEGYnXxn9i8hVhmH3DV6iWP0cbPdeFgN+Mc90=
+
+Name: content/plugins_samples_l.xhtml
+SHA-256-Digest: dHKGSpohpDuiv0DYxx6gMYqNZBgA/63pWnkCWOpEg1g=
+
+Name: org/openjdk/jmc/rcp/intro/CloseIntroAction.class
+SHA-256-Digest: c2s3WTV5Sz3N0XoTvn24AG3BmMDa4EzOdgbLbihRdVY=
+
+Name: content/images/placeholder.png
+SHA-256-Digest: TGjazkY3L14ArsvzZN1o4vwQJwSWcmB4ounBFkhNZ6Y=
+
+Name: content/images/new_page_64.png
+SHA-256-Digest: aE0/Oy/KP7W1x2bMJFKBzasDNdod9GcIPXzPAAg7OLg=
+
+Name: org/openjdk/jmc/rcp/intro/ConsoleExampleAction.class
+SHA-256-Digest: 0AVO+nKm1NtNUEn6hWUJtPAe7GGd4ddeDxvgHlZIo9o=
+
+Name: content/images/icon_discussion.gif
+SHA-256-Digest: MGLHbpcT2MzFSa16sEFYt1/fiESHlwdNdGgqFAYlPOs=
+
+Name: content/images/zoom-selected-node-16.png
+SHA-256-Digest: D+ujUaIeXo54oFylRIleas6/IR208WENsKxSJ9cu6aY=
+
+Name: content/images/webcenter_16x16.png
+SHA-256-Digest: BQC52OOLvn2sONWXBNK2ZUvFPchrrZV1pHICC3mWwyI=
+
+Name: META-INF/maven/org.openjdk.jmc/org.openjdk.jmc.rcp.intro/pom.xml
+SHA-256-Digest: Q5BNE5TAFj9wQz0jhFcjHjhoP0FhON1NiN2mBiqLqhM=
+
+Name: org/openjdk/jmc/rcp/intro/messages.properties
+SHA-256-Digest: QpztaFlSH3SQxjMIrVgwyRnaLa6bZDDhcaG+aqor2Iw=
+
+Name: content/images/console.gif
+SHA-256-Digest: /MGvcZf0gy7Oh6k1OCtGca4jrw07UEPw27jP8fCW03w=
+
+Name: content/images/sp.gif
+SHA-256-Digest: ys3NAjZS5n6vjidGe8OlxgFLHiQB592NEKGC/SH45n4=
+
+Name: content/images/JMC_docs_header.png
+SHA-256-Digest: 1ppthwA0rCVzVas/2zF+w76wt8EFHk1sx/vbIhM7JgQ=
+
+Name: content/images/toolbar-code-64.png
+SHA-256-Digest: TD39ECmCSUypXuv3gQfuchH/d7GMb6t+nqUWrhHbjbg=
+
+Name: content/root.xhtml
+SHA-256-Digest: kRwhv4vpOKgZwxSpF1f5DmJxxrtxLEpMNzcwwzPF8T8=
+
+Name: org/openjdk/jmc/rcp/intro/Messages.class
+SHA-256-Digest: 2Xo4evfPEW5JAgP0A3kKAo1Fd2qPWQzWB1ZzG4uFutc=
+
+Name: org/openjdk/jmc/rcp/intro/IntroToolkit.class
+SHA-256-Digest: z9Ik+0LmaqzcZU0LpSEFULXi/JIXQ2GWMb9ROPjuFog=
+
+Name: content/images/toolbar-general-64.png
+SHA-256-Digest: mpyzZoGHqzJE/6eBCUbfspaKKUcmXKwc5eCs5TtCL7o=
+

@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--   
+   Copyright (c) 2018, 2024, Oracle and/or its affiliates. All rights reserved.
+   
+   DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
+   
+   The contents of this file are subject to the terms of either the Universal Permissive License 
+   v 1.0 as shown at https://oss.oracle.com/licenses/upl
+   
+   or the following license:
+   
+   Redistribution and use in source and binary forms, with or without modification, are permitted
+   provided that the following conditions are met:
+   
+   1. Redistributions of source code must retain the above copyright notice, this list of conditions
+   and the following disclaimer.
+   
+   2. Redistributions in binary form must reproduce the above copyright notice, this list of
+   conditions and the following disclaimer in the documentation and/or other materials provided with
+   the distribution.
+   
+   3. Neither the name of the copyright holder nor the names of its contributors may be used to
+   endorse or promote products derived from this software without specific prior written permission.
+   
+   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR
+   IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+   FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR
+   CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+   DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+   DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
+   WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY
+   WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+-->
+<feature
+      id="org.openjdk.jmc.feature.rcp"
+      label="%name"
+      version="9.1.2.202601140416"
+      provider-name="%provider">
+
+   <description url="%descriptionUrl">
+      %description
+   </description>
+
+   <copyright>
+      %copyright
+   </copyright>
+
+   <includes
+         id="org.openjdk.jmc.feature.console"
+         version="9.1.2.202601140416"/>
+
+   <includes
+         id="org.openjdk.jmc.feature.rcp.ja"
+         version="9.1.2.202601140416"/>
+
+   <includes
+         id="org.openjdk.jmc.feature.core"
+         version="9.1.2.202601140416"/>
+
+   <includes
+         id="org.openjdk.jmc.feature.rcp.zh_CN"
+         version="9.1.2.202601140416"/>
+
+   <includes
+         id="org.openjdk.jmc.feature.flightrecorder"
+         version="9.1.2.202601140416"/>
+
+   <includes
+         id="org.openjdk.jmc.feature.joverflow"
+         version="9.1.2.202601140416"/>
+
+   <includes
+         id="org.openjdk.jmc.feature.console.agent"
+         version="9.1.2.202601140416"/>
+
+   <requires>
+      <import feature="org.eclipse.rcp" version="3.8.0" match="greaterOrEqual"/>
+      <import feature="org.eclipse.help" version="1.4.0" match="greaterOrEqual"/>
+      <import feature="org.eclipse.equinox.p2.rcp.feature" version="1.1.0" match="greaterOrEqual"/>
+      <import plugin="org.eclipse.core.resources"/>
+      <import plugin="org.eclipse.jface.text"/>
+      <import plugin="org.eclipse.ui"/>
+      <import plugin="org.eclipse.ui.forms"/>
+      <import plugin="org.eclipse.ui.views"/>
+      <import plugin="org.eclipse.core.filesystem"/>
+      <import plugin="org.eclipse.osgi.services"/>
+      <import plugin="org.eclipse.text"/>
+      <import plugin="org.eclipse.core.net"/>
+      <import plugin="org.eclipse.equinox.security"/>
+      <import plugin="org.eclipse.ui.intro"/>
+      <import plugin="org.eclipse.ui.net"/>
+      <import plugin="org.eclipse.equinox.event"/>
+      <import plugin="org.eclipse.equinox.p2.director.app"/>
+   </requires>
+
+   <plugin
+         id="org.openjdk.jmc.osgi.extension"
+         download-size="8"
+         install-size="13"
+         version="9.1.2.202601140416"
+         fragment="true"
+         unpack="false"/>
+
+   <plugin
+         id="org.openjdk.jmc.rcp.application"
+         download-size="2362"
+         install-size="3037"
+         version="9.1.2.202601140416"
+         unpack="false"/>
+
+   <plugin
+         id="org.openjdk.jmc.rcp.application.ja"
+         nl="ja_JP,ja"
+         download-size="9"
+         install-size="23"
+         version="9.1.2.202601140416"
+         fragment="true"
+         unpack="false"/>
+
+   <plugin
+         id="org.openjdk.jmc.rcp.application.zh_CN"
+         nl="zh_CN"
+         download-size="9"
+         install-size="22"
+         version="9.1.2.202601140416"
+         fragment="true"
+         unpack="false"/>
+
+   <plugin
+         id="org.openjdk.jmc.rcp.intro"
+         download-size="103"
+         install-size="136"
+         version="9.1.2.202601140416"
+         unpack="false"/>
+
+   <plugin
+         id="org.openjdk.jmc.commands"
+         download-size="45"
+         install-size="94"
+         version="9.1.2.202601140416"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.equinox.simpleconfigurator"
+         download-size="55"
+         install-size="102"
+         version="1.5.500.v20250306-1127"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.update.configurator"
+         download-size="101"
+         install-size="196"
+         version="3.5.700.v20250512-0645"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.equinox.launcher"
+         download-size="51"
+         install-size="93"
+         version="1.7.0.v20250519-0528"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.core.runtime"
+         download-size="81"
+         install-size="170"
+         version="3.33.100.v20250516-0931"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.equinox.common"
+         download-size="160"
+         install-size="308"
+         version="3.20.100.v20250506-0427"
+         unpack="false"/>
+
+   <plugin
+         id="org.apache.felix.scr"
+         download-size="399"
+         install-size="907"
+         version="2.2.12"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.equinox.p2.reconciler.dropins"
+         download-size="53"
+         install-size="111"
+         version="1.5.600.v20250518-0617"
+         unpack="false"/>
+
+   <plugin 
+         id="org.eclipse.e4.ui.css.swt.theme"
+         download-size="31"
+         install-size="54"
+         version="0.14.500.v20250213-1508"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.ui.themes"
+         download-size="38"
+         install-size="105"
+         version="1.2.2800.v20250516-0925"/>
+<license url="%licenseUrl">
+      %license
+   </license></feature>

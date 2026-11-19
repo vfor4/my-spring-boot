@@ -1,0 +1,194 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.3
+Build-Jdk-Spec: 21
+Built-By: 
+Bundle-ManifestVersion: 2
+Bundle-Name: Intro Plug-in
+Bundle-SymbolicName: org.openjdk.jmc.rcp.intro;singleton:=true
+Bundle-Version: 9.1.2.202601140416
+Bundle-Vendor: Oracle Corporation
+Bundle-Localization: plugin
+Require-Bundle: org.eclipse.ui,org.eclipse.ui.forms,org.eclipse.core.run
+ time,org.eclipse.ui.intro,org.openjdk.jmc.rcp.application,org.openjdk.j
+ mc.ui,org.openjdk.jmc.console.ui,org.openjdk.jmc.rjmx
+Bundle-ActivationPolicy: lazy
+Automatic-Module-Name: org.openjdk.jmc.rcp.intro
+Bundle-License: Universal Permissive License Version 1.0;link="https://o
+ ss.oracle.com/licenses/upl"
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=21))"
+
+Name: content/root_l.xhtml
+SHA-256-Digest: 3Y7ko/izRrw1LXkl7Je5iz8QXWbOqYCstt2ko1W28uM=
+
+Name: content/console_samples_l.xhtml
+SHA-256-Digest: eFEsyUbZnOrkegJ9DpmRlmYuns+RO+7tYKKo8jcWfec=
+
+Name: plugin.xml
+SHA-256-Digest: r44SUHL+oyjnstbqig/z2bDxEMU5923q4F1E3h/viDk=
+
+Name: content/images/memleak.png
+SHA-256-Digest: uGoQLjAS0hMax3R+eQcoR3fnz1hxQTnGkd+6F99ENT4=
+
+Name: content/images/output_general.gif
+SHA-256-Digest: P3d+VS7w9ETMy9Z/4zSVAdIgZR0qaPFy+nzLLmt0Oyk=
+
+Name: content/images/mission_control_64.png
+SHA-256-Digest: UuC+TEx2+DrpNxoc2BCtwD4zZEweoX0MaPT7YaKRIYk=
+
+Name: content/images/dtrace.gif
+SHA-256-Digest: 0faEFlWKrrPkHP9zEEvrng3YeamPS6pDqelsnZhUpXk=
+
+Name: plugin.properties
+SHA-256-Digest: crVykIL0te3l3MSv/XWsgyedD5NC9R1xuN8EyjgEBec=
+
+Name: content/jfr_samples_l.xhtml
+SHA-256-Digest: IHIFspThCz5zf3yn42o0cZhsTMKa8Zj5THuxoDprq3I=
+
+Name: content/standby.xhtml
+SHA-256-Digest: wQN7+cAx546ublYgns5KkhGl75eLAmlzJsAqpQY2lqc=
+
+Name: license/LICENSE.txt
+SHA-256-Digest: lGyHxr2+fOSHGtATDd+eeudbgHtwUsGUf1b3a5st75U=
+
+Name: content/images/icon_tutorial.gif
+SHA-256-Digest: 0qIhCXz86njQ5yzWWXvcePwOLSNapgBXvVijzPfidMw=
+
+Name: content/standby.css
+SHA-256-Digest: GNjTEiG2a9r1lDjqH4Yg7SSwRMe7ou1f/EiV5pd6Fyk=
+
+Name: content/images/expandallnodes.gif
+SHA-256-Digest: VSgB41bdAwuPdQZD8Jf/e1b9T+8WjY2a+EujGEfL9vQ=
+
+Name: content/plugins_samples.xhtml
+SHA-256-Digest: 2s3Hfz6UK8V6yXzAXlLeTn662Vzjjau3d6nR8bBMev0=
+
+Name: content/strings.xhtml
+SHA-256-Digest: ja0A1U8b0t5yrqiA4bHZc2qU+M4PBh2UUKMCJF52zkI=
+
+Name: content/images/missioncontrol.gif
+SHA-256-Digest: IDwtiD1j+j81nJiSe4xWYN43b3WE5R33TolsrJ5PZM4=
+
+Name: content/images/toolbar-runtime-64.png
+SHA-256-Digest: Gr9NLDqFNCsxug0XI+LxWH7jSX+oNdZwthRsxwm8xEU=
+
+Name: content/images/toolbar-threads-64.png
+SHA-256-Digest: gq1ZYMESRx3LDjECsgmRe+UUD/VjsMJbnqnFkNWlxnY=
+
+Name: content/images/jfr.png
+SHA-256-Digest: ux2XktOZXLCi60VXgi2MpRN3BGdI6czcOhY4BSwxCYs=
+
+Name: content/images/help.gif
+SHA-256-Digest: EJavqQvttJkIcTDz+hDXV1tGirknh1vii1KKxVpRDLM=
+
+Name: content/jfr_samples.xhtml
+SHA-256-Digest: lZvuIAMxMsumyrhc+03PYIaoZms0VRDbY8/NZ/N80lA=
+
+Name: content/root.css
+SHA-256-Digest: tHuC3tLgTTsoyyzXt0sx98FFRe7LxSgPdohxCeuE2hc=
+
+Name: META-INF/maven/org.openjdk.jmc/org.openjdk.jmc.rcp.intro/pom.prope
+ rties
+SHA-256-Digest: RN6/xB9ePqJWhTfxWCmsmfbG85Nr8XDrTmvxezgI3vg=
+
+Name: org/openjdk/jmc/rcp/intro/FlightRecordingExampleAction.class
+SHA-256-Digest: 9I2gJvKgHTNlz0fOPRLqFluZGx1r7hDiotIfDzIAT8E=
+
+Name: content/images/debug_watch.gif
+SHA-256-Digest: sHgsJV1DUYdvUnnxoarmOxiUs3l3n2e5QmQyaSVIXJM=
+
+Name: introContent.xml
+SHA-256-Digest: VXOLL2dLYmDtgXJIVUp7zbGUG1BdZN+k0Ps0DLfmLNw=
+
+Name: content/images/instancesgraph.gif
+SHA-256-Digest: WeFUtaKXUtXvFJ9RWFCqAkVJiPfM9f+mvLeCFwr84NY=
+
+Name: content/images/gc-16.png
+SHA-256-Digest: KXG+wyv+OJSmBXBsOl25yNVr5AaTL3SzpJcdBAx7Cuc=
+
+Name: content/pageparts.xhtml
+SHA-256-Digest: X5apTzUVbXJ7whz/E2GyTbWls3nbAuny3zjr9kzNpiM=
+
+Name: content/images/toolbar-latency-64.png
+SHA-256-Digest: qJyDEBuxzLKcaXUOgw1vH5y228n3t10j9rMk52B2MAM=
+
+Name: content/images/toolbar-memory-64.png
+SHA-256-Digest: KXARoVR1MYnTdKIqOJ8mgqS9IVX3D6ihHByx+h6RmWc=
+
+Name: content/images/joined_classes_16.png
+SHA-256-Digest: RRH/Ec5mP0jLHUfjgvO5fgLW88JLwidDK2/73VBPq/8=
+
+Name: content/images/joverflow_16.png
+SHA-256-Digest: x0BzT+CBfEkwOtO0IleSOh5MZ8lqE4gAwouYjK68myY=
+
+Name: content/console_samples.xhtml
+SHA-256-Digest: vQOvt7vl/DonC40Zhl1lh8KQlFZPXfSJ0tAJkwFHk7Q=
+
+Name: content/root_l.css
+SHA-256-Digest: G7SP4iRYDI+7FygNxfQaB2KaJBkKUVzEGlRcpMKDoYA=
+
+Name: content/images/toolbar-mbean-64.png
+SHA-256-Digest: xBOGIsFao5yCvM7YxusQpKZwrKLO4ykCX4BTf5WZgY4=
+
+Name: content/shared.css
+SHA-256-Digest: Pz4bZtGGfvkTt//evAXpm3mWGszx8L1RRLMGTDPhskk=
+
+Name: content/images/debug_callstack.gif
+SHA-256-Digest: 2cnolr9bPRMs7h2AXL1qfe3LVqz6ZN25w4TsDaBDBP0=
+
+Name: content/images/typesgraph_C.gif
+SHA-256-Digest: 9LcPJd8RMXxM7YOoAwVSLG9Y3JaueBHkjMkc3gnNh/Q=
+
+Name: content/plugins_samples_l.xhtml
+SHA-256-Digest: 75KxdeihCGCZyK1uamGB8VuOGatMzEyqFsPgSaVkrNs=
+
+Name: org/openjdk/jmc/rcp/intro/CloseIntroAction.class
+SHA-256-Digest: CAhw7SFN5InzTLh51YEhDl0OvOGET4mn5kvyiByVT8w=
+
+Name: content/images/placeholder.png
+SHA-256-Digest: 9kgWjS1ojU2SZPDFnwvdFhRDMwu8LBQFSgCB/xeKLAE=
+
+Name: content/images/new_page_64.png
+SHA-256-Digest: mwAqu8qXDeyvg6xcdf+LgzXWyAHBjQZrTACNnBWYZrY=
+
+Name: org/openjdk/jmc/rcp/intro/ConsoleExampleAction.class
+SHA-256-Digest: cc3S6eHxhwfISxNy3Gqesgz87T7cl3ft/cVOTd5xA0U=
+
+Name: content/images/icon_discussion.gif
+SHA-256-Digest: 65CbtngE2JCXwL+pWtY+Zz+ZbeZjT+TQBq2ZXpbb/Oc=
+
+Name: content/images/zoom-selected-node-16.png
+SHA-256-Digest: Qca8sYu9mhy1eaO/D/hGjJ8Z9knwFpVDTe41LT6FdA4=
+
+Name: content/images/webcenter_16x16.png
+SHA-256-Digest: Z/kCkI3FEm9oxAjHbD6PfYnw8GJe6xUPiUIV85ENwKo=
+
+Name: META-INF/maven/org.openjdk.jmc/org.openjdk.jmc.rcp.intro/pom.xml
+SHA-256-Digest: 0wGKJspJ84uP1TcFraiuZj78vKr4QN2PPqQtdAmNXaA=
+
+Name: org/openjdk/jmc/rcp/intro/messages.properties
+SHA-256-Digest: nLB0WRtUEWcn4QE1IANQ3wxFo+ErigHJdPbyHUP1MCc=
+
+Name: content/images/console.gif
+SHA-256-Digest: MlqyYWPARcX0vtYk8wv1gtsIrrDk1nMg+cqhw9JmDiA=
+
+Name: content/images/sp.gif
+SHA-256-Digest: 3UOq4DjTe2OyuxmT5Co7CxtqDPplq6lsEn8fxyBv/s0=
+
+Name: content/images/JMC_docs_header.png
+SHA-256-Digest: gHn3nbzcoh9Wjg8Fimqrg14jFjPfRjSEiBj7N3HfhnI=
+
+Name: content/images/toolbar-code-64.png
+SHA-256-Digest: 3qJuW9VfsepUYO3cHGN7UVMvTZbbJw8IFYgzuHFbbTk=
+
+Name: content/root.xhtml
+SHA-256-Digest: b64nsJR9RhB5XvMHoEXzgZ5AOAJrhYRO/DI/UinPTu8=
+
+Name: org/openjdk/jmc/rcp/intro/Messages.class
+SHA-256-Digest: g6rGwa/59HgGHxQ6ABy1MlmVrS7TdfBVEZ8jQREE19w=
+
+Name: org/openjdk/jmc/rcp/intro/IntroToolkit.class
+SHA-256-Digest: PB7eUJRBpsSkVT5nf6vkymwW46QuoyRZ6z2PmBjL4zo=
+
+Name: content/images/toolbar-general-64.png
+SHA-256-Digest: j9xBPPrMH6E9ZkkjhnVZ4URF2Ul+VsnCxKdKVB+Wluk=
+

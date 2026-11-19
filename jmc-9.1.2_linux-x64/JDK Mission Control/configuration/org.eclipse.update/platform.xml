@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config date="1768364387690" transient="false">
+	<site updateable="true" url="platform:/base/" enabled="true" policy="USER-EXCLUDE">
+		<feature id="org.eclipse.emf.common" version="2.35.0.v20250401-0947" url="features/org.eclipse.emf.common_2.35.0.v20250401-0947/">
+		</feature>
+		<feature id="org.eclipse.babel.nls_eclipse_zh" version="4.26.0.v20230220105658" url="features/org.eclipse.babel.nls_eclipse_zh_4.26.0.v20230220105658/">
+		</feature>
+		<feature id="org.openjdk.jmc.feature.console" version="9.1.2.202601140416" url="features/org.openjdk.jmc.feature.console_9.1.2.202601140416/">
+		</feature>
+		<feature id="org.eclipse.help" version="2.3.2200.v20250711-1750" url="features/org.eclipse.help_2.3.2200.v20250711-1750/" plugin-identifier="org.eclipse.help.base">
+		</feature>
+		<feature id="org.eclipse.ecf.filetransfer.httpclient5.feature" version="1.2.0.v20250501-1000" url="features/org.eclipse.ecf.filetransfer.httpclient5.feature_1.2.0.v20250501-1000/">
+		</feature>
+		<feature id="org.eclipse.equinox.p2.rcp.feature" version="1.4.2800.v20250521-0421" url="features/org.eclipse.equinox.p2.rcp.feature_1.4.2800.v20250521-0421/">
+		</feature>
+		<feature id="org.eclipse.rcp" version="4.36.0.v20250711-1750" url="features/org.eclipse.rcp_4.36.0.v20250711-1750/">
+		</feature>
+		<feature id="org.openjdk.jmc.feature.rcp" version="9.1.2.202601140416" url="features/org.openjdk.jmc.feature.rcp_9.1.2.202601140416/">
+		</feature>
+		<feature id="org.openjdk.jmc.feature.rcp.ja" version="9.1.2.202601140416" url="features/org.openjdk.jmc.feature.rcp.ja_9.1.2.202601140416/">
+		</feature>
+		<feature id="org.eclipse.emf.ecore" version="2.40.0.v20250414-1351" url="features/org.eclipse.emf.ecore_2.40.0.v20250414-1351/">
+		</feature>
+		<feature id="org.eclipse.equinox.p2.core.feature" version="1.7.600.v20250521-0415" url="features/org.eclipse.equinox.p2.core.feature_1.7.600.v20250521-0415/">
+		</feature>
+		<feature id="org.openjdk.jmc.feature.joverflow" version="9.1.2.202601140416" url="features/org.openjdk.jmc.feature.joverflow_9.1.2.202601140416/">
+		</feature>
+		<feature id="org.eclipse.babel.nls_eclipse_ja" version="4.26.0.v20230220105658" url="features/org.eclipse.babel.nls_eclipse_ja_4.26.0.v20230220105658/">
+		</feature>
+		<feature id="org.eclipse.e4.rcp" version="4.36.0.v20250528-1759" url="features/org.eclipse.e4.rcp_4.36.0.v20250528-1759/">
+		</feature>
+		<feature id="org.eclipse.ecf.core.feature" version="1.7.0.v20250304-2338" url="features/org.eclipse.ecf.core.feature_1.7.0.v20250304-2338/">
+		</feature>
+		<feature id="org.eclipse.ecf.filetransfer.httpclientjava.feature" version="2.1.0.v20250108-1923" url="features/org.eclipse.ecf.filetransfer.httpclientjava.feature_2.1.0.v20250108-1923/">
+		</feature>
+		<feature id="org.openjdk.jmc.feature.flightrecorder" version="9.1.2.202601140416" url="features/org.openjdk.jmc.feature.flightrecorder_9.1.2.202601140416/">
+		</feature>
+		<feature id="org.openjdk.jmc.feature.rcp.zh_CN" version="9.1.2.202601140416" url="features/org.openjdk.jmc.feature.rcp.zh_CN_9.1.2.202601140416/">
+		</feature>
+		<feature id="org.openjdk.jmc.feature.console.agent" version="9.1.2.202601140416" url="features/org.openjdk.jmc.feature.console.agent_9.1.2.202601140416/">
+		</feature>
+		<feature id="org.eclipse.ecf.filetransfer.feature" version="3.15.0.v20250115-0406" url="features/org.eclipse.ecf.filetransfer.feature_3.15.0.v20250115-0406/">
+		</feature>
+		<feature id="org.openjdk.jmc.feature.core" version="9.1.2.202601140416" url="features/org.openjdk.jmc.feature.core_9.1.2.202601140416/" plugin-identifier="org.openjdk.jmc.ui">
+		</feature>
+	</site>
+</config>
